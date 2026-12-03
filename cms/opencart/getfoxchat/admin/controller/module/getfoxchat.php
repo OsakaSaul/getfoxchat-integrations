@@ -6,6 +6,9 @@ class Getfoxchat extends \Opencart\System\Engine\Controller {
 		$this->load->language('extension/getfoxchat/module/getfoxchat');
 		$this->document->setTitle($this->language->get('heading_title'));
 		$data['breadcrumbs'] = [];
+		$data['breadcrumbs'][] = ['text' => $this->language->get('text_home'), 'href' => $this->url->link('common/dashboard', 'user_token=' . $this->session->data['user_token'])];
+		$data['breadcrumbs'][] = ['text' => $this->language->get('text_extension'), 'href' => $this->url->link('marketplace/extension', 'user_token=' . $this->session->data['user_token'] . '&type=module')];
+		$data['breadcrumbs'][] = ['text' => $this->language->get('heading_title'), 'href' => $this->url->link('extension/getfoxchat/module/getfoxchat', 'user_token=' . $this->session->data['user_token'])];
 		$data['save'] = $this->url->link('extension/getfoxchat/module/getfoxchat.save', 'user_token=' . $this->session->data['user_token']);
 		$data['back'] = $this->url->link('marketplace/extension', 'user_token=' . $this->session->data['user_token'] . '&type=module');
 		$data['module_getfoxchat_site_id'] = $this->config->get('module_getfoxchat_site_id');

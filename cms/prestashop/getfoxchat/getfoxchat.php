@@ -15,7 +15,7 @@ class Getfoxchat extends Module
     {
         $this->name = 'getfoxchat';
         $this->tab = 'front_office_features';
-        $this->version = '0.1.0';
+        $this->version = '0.1.1';
         $this->author = 'GetFoxChat';
         $this->need_instance = 0;
         $this->ps_versions_compliancy = ['min' => '8.0.0', 'max' => _PS_VERSION_];

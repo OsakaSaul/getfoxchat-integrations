@@ -24,6 +24,6 @@ The npm packages are published separately; until they appear on npm, use the fol
 
 ## What is tested
 
-`php -l` on every PHP file and a script (`tests/prestashop_hook_test.php`) that runs the PrestaShop module against stand-in classes. Each npm package has its own unit tests (`npm test` inside the folder). None of the CMS modules has been installed into Drupal, PrestaShop, OpenCart or Magento, and the npm packages have not been run inside a real Astro, Docusaurus, Nuxt or Eleventy site.
+`php -l` on every PHP file and three scripts (`tests/prestashop_hook_test.php`, `tests/opencart_event_test.php`, `tests/drupal_hook_test.php`) that run the PrestaShop hook, the OpenCart footer event and the Drupal hook against stand-in classes. Each npm package has its own unit tests (`npm test` inside the folder). None of the CMS modules has been installed into Drupal, PrestaShop, OpenCart or Magento, and the npm packages have not been run inside a real Astro, Docusaurus, Nuxt or Eleventy site.
 
 Licence: MIT.

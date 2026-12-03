@@ -1,0 +1,7 @@
+getfoxchat.settings:
+  path: '/admin/config/services/getfoxchat'
+  defaults:
+    _form: '\Drupal\getfoxchat\Form\SettingsForm'
+    _title: 'GetFoxChat'
+  requirements:
+    _permission: 'administer site configuration'

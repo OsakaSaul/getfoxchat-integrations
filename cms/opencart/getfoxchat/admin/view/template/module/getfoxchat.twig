@@ -1,0 +1,9 @@
+{{ header }}{{ column_left }}
+<div id="content"><div class="page-header"><div class="container-fluid"><h1>GetFoxChat</h1></div></div>
+<div class="container-fluid"><form id="form-getfoxchat" action="{{ save }}" method="post" data-oc-toggle="ajax">
+<div class="mb-3"><label for="input-site-id" class="form-label" title="From your GetFoxChat dashboard">Site ID</label>
+<input type="text" name="module_getfoxchat_site_id" value="{{ module_getfoxchat_site_id }}" id="input-site-id" class="form-control" placeholder="123e4567-e89b-12d3-a456-426614174000"/>
+<div class="form-text">From your GetFoxChat dashboard. The chat appears on the storefront only. Leave the status off to hide it.</div></div>
+<div class="form-check form-switch mb-3"><input type="hidden" name="module_getfoxchat_status" value="0"/><input type="checkbox" name="module_getfoxchat_status" value="1" id="input-status" class="form-check-input"{% if module_getfoxchat_status %} checked{% endif %}/><label for="input-status" class="form-check-label">Status</label></div>
+<button type="submit" class="btn btn-primary">Save</button> <a href="{{ back }}" class="btn btn-light">Back</a></form></div></div>
+{{ footer }}

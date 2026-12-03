@@ -1,0 +1,9 @@
+<?php
+/** @var \Magento\Framework\View\Element\Template $block */
+/** @var \Magento\Framework\Escaper $escaper */
+$siteId = $block->getViewModel()->getSiteId();
+if ($siteId === '') {
+    return;
+}
+?>
+<script src="https://getfoxchat.com/widget.js" data-site-id="<?= $escaper->escapeHtmlAttr($siteId) ?>" defer></script>

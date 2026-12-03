@@ -1,0 +1,5 @@
+getfoxchat.settings:
+  title: 'GetFoxChat'
+  description: 'Set the GetFoxChat site ID.'
+  parent: system.admin_config_services
+  route_name: getfoxchat.settings

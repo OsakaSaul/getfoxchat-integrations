@@ -1,0 +1,32 @@
+<?php
+
+/**
+ * @file
+ * Adds the GetFoxChat widget script to public pages.
+ */
+
+/**
+ * Implements hook_page_attachments().
+ */
+function getfoxchat_page_attachments(array &$attachments) {
+  $attachments['#cache']['tags'][] = 'config:getfoxchat.settings';
+  if (\Drupal::service('router.admin_context')->isAdminRoute()) {
+    return;
+  }
+  $site_id = \Drupal::config('getfoxchat.settings')->get('site_id');
+  if (!is_string($site_id) || !preg_match('/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i', $site_id)) {
+    return;
+  }
+  $attachments['#attached']['html_head'][] = [
+    [
+      '#type' => 'html_tag',
+      '#tag' => 'script',
+      '#attributes' => [
+        'src' => 'https://getfoxchat.com/widget.js',
+        'data-site-id' => strtolower($site_id),
+        'defer' => TRUE,
+      ],
+    ],
+    'getfoxchat_widget',
+  ];
+}

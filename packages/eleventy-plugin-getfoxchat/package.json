@@ -1,0 +1,42 @@
+{
+  "name": "eleventy-plugin-getfoxchat",
+  "version": "0.1.0",
+  "description": "Eleventy (11ty) plugin that adds the GetFoxChat AI chat to every page it builds.",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "shared.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "eleventy-plugin",
+    "11ty",
+    "eleventy",
+    "getfoxchat",
+    "chat",
+    "ai-chat",
+    "chat-widget"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OsakaSaul/getfoxchat-integrations.git",
+    "directory": "packages/eleventy-plugin-getfoxchat"
+  },
+  "homepage": "https://github.com/OsakaSaul/getfoxchat-integrations/tree/main/packages/eleventy-plugin-getfoxchat#readme",
+  "bugs": {
+    "url": "https://github.com/OsakaSaul/getfoxchat-integrations/issues"
+  },
+  "author": "Saul Fleischman",
+  "scripts": {
+    "test": "node --test"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

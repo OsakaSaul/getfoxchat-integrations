@@ -1,0 +1,6 @@
+name: GetFoxChat
+type: module
+description: 'Adds the GetFoxChat AI chat to every public page of the site.'
+package: Other
+core_version_requirement: ^10 || ^11
+configure: getfoxchat.settings

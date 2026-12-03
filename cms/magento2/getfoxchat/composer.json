@@ -1,0 +1,9 @@
+{
+  "name": "osakasaul/module-getfoxchat",
+  "description": "Adds the GetFoxChat AI chat to the storefront.",
+  "type": "magento2-module",
+  "license": "MIT",
+  "version": "0.1.0",
+  "require": { "php": ">=8.1", "magento/framework": "*" },
+  "autoload": { "files": ["registration.php"], "psr-4": { "GetFoxChat\\Chat\\": "" } }
+}

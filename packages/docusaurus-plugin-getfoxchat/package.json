@@ -1,0 +1,45 @@
+{
+  "name": "docusaurus-plugin-getfoxchat",
+  "version": "0.1.0",
+  "description": "Docusaurus plugin that adds the GetFoxChat AI chat to every page of your docs.",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "shared.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "docusaurus-plugin",
+    "docusaurus",
+    "docusaurus-v3",
+    "getfoxchat",
+    "chat",
+    "ai-chat",
+    "chat-widget"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OsakaSaul/getfoxchat-integrations.git",
+    "directory": "packages/docusaurus-plugin-getfoxchat"
+  },
+  "homepage": "https://github.com/OsakaSaul/getfoxchat-integrations/tree/main/packages/docusaurus-plugin-getfoxchat#readme",
+  "bugs": {
+    "url": "https://github.com/OsakaSaul/getfoxchat-integrations/issues"
+  },
+  "author": "Saul Fleischman",
+  "scripts": {
+    "test": "node --test"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@docusaurus/core": ">=3"
+  }
+}

@@ -1,0 +1,22 @@
+{
+ "lovable": {
+  "name": "Lovable",
+  "install_guide": "https://getfoxchat.com/install/react?utm_source=github&utm_medium=prompt-pack&utm_campaign=ai-builders-lovable",
+  "prompt": "Add the GetFoxChat chat widget to this site so it appears on every page.\n\n1. Open index.html in the project root.\n2. Paste this exact line on its own line just above the closing </body> tag:\n   <script src=\"https://getfoxchat.com/widget.js\" data-site-id=\"YOUR_SITE_ID\" defer></script>\n3. Keep the defer attribute and leave the src address exactly as written.\n4. Do not change anything else and do not add a package.\nReplace YOUR_SITE_ID with: [paste your GetFoxChat site ID here]"
+ },
+ "bolt": {
+  "name": "Bolt",
+  "install_guide": "https://getfoxchat.com/install/react?utm_source=github&utm_medium=prompt-pack&utm_campaign=ai-builders-bolt",
+  "prompt": "Add the GetFoxChat chat widget to this site so it appears on every page.\n\n1. Open index.html in the project root.\n2. Paste this exact line on its own line just above the closing </body> tag:\n   <script src=\"https://getfoxchat.com/widget.js\" data-site-id=\"YOUR_SITE_ID\" defer></script>\n3. Keep the defer attribute and leave the src address exactly as written.\n4. Do not change anything else and do not add a package.\nReplace YOUR_SITE_ID with: [paste your GetFoxChat site ID here]"
+ },
+ "v0": {
+  "name": "v0",
+  "install_guide": "https://getfoxchat.com/install/nextjs?utm_source=github&utm_medium=prompt-pack&utm_campaign=ai-builders-v0",
+  "prompt": "Add the GetFoxChat chat widget to this app so it appears on every page.\n\n1. Open app/layout.tsx (the root layout).\n2. Add `import Script from 'next/script'` at the top.\n3. Inside the returned <html> element, after {children}, add:\n   <Script src=\"https://getfoxchat.com/widget.js\" data-site-id=\"YOUR_SITE_ID\" strategy=\"afterInteractive\" />\n4. Do not change anything else, do not add a package, and do not rewrite the script address.\nReplace YOUR_SITE_ID with: [paste your GetFoxChat site ID here]"
+ },
+ "replit": {
+  "name": "Replit Agent",
+  "install_guide": "https://getfoxchat.com/install/custom?utm_source=github&utm_medium=prompt-pack&utm_campaign=ai-builders-replit",
+  "prompt": "Add the GetFoxChat chat widget to this site so it appears on every page.\n\n1. Open index.html in the project root.\n2. Paste this exact line on its own line just above the closing </body> tag:\n   <script src=\"https://getfoxchat.com/widget.js\" data-site-id=\"YOUR_SITE_ID\" defer></script>\n3. Keep the defer attribute and leave the src address exactly as written.\n4. Do not change anything else and do not add a package.\nReplace YOUR_SITE_ID with: [paste your GetFoxChat site ID here]"
+ }
+}

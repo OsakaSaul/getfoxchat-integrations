@@ -2,6 +2,10 @@
 
 Small, MIT-licensed modules that add the [GetFoxChat](https://getfoxchat.com/?ref=integrations) chat to a site. Each one prints the chat script with the site ID you save, and nothing else. Get a site ID from your GetFoxChat dashboard.
 
+## AI site builders (`ai-site-builders/`)
+
+Copy-paste prompts that make Lovable, Bolt, v0 and Replit Agent add the chat to the app they built: [ai-site-builders](./ai-site-builders). A test checks each prompt holds the exact script line and nothing else; they have not been run inside the builders yet.
+
 ## Self-hosted shops and CMS (`cms/`)
 
 | Folder | For | Install |

@@ -27,3 +27,7 @@ The npm packages are published separately; until they appear on npm, use the fol
 `php -l` on every PHP file and three scripts (`tests/prestashop_hook_test.php`, `tests/opencart_event_test.php`, `tests/drupal_hook_test.php`) that run the PrestaShop hook, the OpenCart footer event and the Drupal hook against stand-in classes. Each npm package has its own unit tests (`npm test` inside the folder). None of the CMS modules has been installed into Drupal, PrestaShop, OpenCart or Magento, and the npm packages have not been run inside a real Astro, Docusaurus, Nuxt or Eleventy site.
 
 Licence: MIT.
+
+---
+
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .

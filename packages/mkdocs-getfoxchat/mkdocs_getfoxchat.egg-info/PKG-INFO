@@ -1,0 +1,47 @@
+Metadata-Version: 2.4
+Name: mkdocs-getfoxchat
+Version: 0.1.0
+Summary: MkDocs plugin that adds the GetFoxChat AI chat to every page of your docs.
+Author: Saul Fleischman
+License: MIT
+Project-URL: Homepage, https://getfoxchat.com/install/mkdocs?ref=pypi-mkdocs
+Project-URL: Repository, https://github.com/OsakaSaul/getfoxchat-integrations/tree/main/packages/mkdocs-getfoxchat
+Keywords: mkdocs,mkdocs-plugin,getfoxchat,chat,chat-widget
+Classifier: Framework :: MkDocs
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: mkdocs>=1.4
+Dynamic: license-file
+
+# mkdocs-getfoxchat
+
+MkDocs plugin that adds the [GetFoxChat](https://getfoxchat.com/?ref=pypi-mkdocs) AI chat to every page of your docs. You need a GetFoxChat site ID (it looks like `123e4567-e89b-12d3-a456-426614174000`); find it in your GetFoxChat dashboard.
+
+## Use
+
+```
+pip install mkdocs-getfoxchat
+```
+
+```yaml
+# mkdocs.yml
+plugins:
+  - search
+  - getfoxchat:
+      site_id: YOUR_SITE_ID
+```
+
+The chat loads from `https://getfoxchat.com/widget.js`, once per page, with `defer`. Without a valid site ID the build stops, so you cannot publish docs without the chat by mistake.
+
+Step by step guide: https://getfoxchat.com/install/mkdocs?ref=pypi-mkdocs
+
+## Test
+
+```
+python -m unittest discover -s tests
+```
+
+Licence: MIT.

@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+mkdocs_getfoxchat/__init__.py
+mkdocs_getfoxchat/plugin.py
+mkdocs_getfoxchat.egg-info/PKG-INFO
+mkdocs_getfoxchat.egg-info/SOURCES.txt
+mkdocs_getfoxchat.egg-info/dependency_links.txt
+mkdocs_getfoxchat.egg-info/entry_points.txt
+mkdocs_getfoxchat.egg-info/requires.txt
+mkdocs_getfoxchat.egg-info/top_level.txt
+tests/test_plugin.py

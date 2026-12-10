@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mkdocs-getfoxchat"
+version = "0.1.0"
+description = "MkDocs plugin that adds the GetFoxChat AI chat to every page of your docs."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = ["mkdocs>=1.4"]
+authors = [{ name = "Saul Fleischman" }]
+keywords = ["mkdocs", "mkdocs-plugin", "getfoxchat", "chat", "chat-widget"]
+classifiers = ["Framework :: MkDocs", "License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3"]
+
+[project.urls]
+Homepage = "https://getfoxchat.com/install/mkdocs?ref=pypi-mkdocs"
+Repository = "https://github.com/OsakaSaul/getfoxchat-integrations/tree/main/packages/mkdocs-getfoxchat"
+
+[project.entry-points."mkdocs.plugins"]
+getfoxchat = "mkdocs_getfoxchat.plugin:GetFoxChatPlugin"
+
+[tool.setuptools.packages.find]
+include = ["mkdocs_getfoxchat*"]

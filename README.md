@@ -23,12 +23,13 @@ Copy-paste prompts that make Lovable, Bolt, v0 and Replit Agent add the chat to 
 | packages/docusaurus-plugin-getfoxchat | Docusaurus | `npm i docusaurus-plugin-getfoxchat` |
 | packages/nuxt-getfoxchat | Nuxt | `npm i nuxt-getfoxchat` |
 | packages/eleventy-plugin-getfoxchat | Eleventy | `npm i eleventy-plugin-getfoxchat` |
+| packages/mkdocs-getfoxchat | MkDocs | `pip install mkdocs-getfoxchat` (once on PyPI) |
 
 The npm packages are published separately; until they appear on npm, use the folder. The chat appears on public pages only; leaving the site ID empty turns it off.
 
 ## What is tested
 
-`php -l` on every PHP file and three scripts (`tests/prestashop_hook_test.php`, `tests/opencart_event_test.php`, `tests/drupal_hook_test.php`) that run the PrestaShop hook, the OpenCart footer event and the Drupal hook against stand-in classes. Each npm package has its own unit tests (`npm test` inside the folder). None of the CMS modules has been installed into Drupal, PrestaShop, OpenCart or Magento, and the npm packages have not been run inside a real Astro, Docusaurus, Nuxt or Eleventy site.
+`php -l` on every PHP file and three scripts (`tests/prestashop_hook_test.php`, `tests/opencart_event_test.php`, `tests/drupal_hook_test.php`) that run the PrestaShop hook, the OpenCart footer event and the Drupal hook against stand-in classes. Each npm package has its own unit tests (`npm test` inside the folder). The MkDocs plugin has its own (`python -m unittest discover -s tests` inside the folder) and was run once in a real `mkdocs build` (MkDocs 1.6, 2026-12-10): the chat line lands once on each page; the 404 page is not passed through page hooks, so it has no chat. None of the CMS modules has been installed into Drupal, PrestaShop, OpenCart or Magento, and the npm packages have not been run inside a real Astro, Docusaurus, Nuxt or Eleventy site.
 
 Licence: MIT.
 
